@@ -1,6 +1,8 @@
 <p>
 &nbsp;<span style="color:rgb(255,153,0)"><span style="font-family:verdana"><span style="font-size:xx-large"><em><strong>CUTEst</strong></em></span></span></span></p>
 
+<span style="color:#FF0000"> CUTest </span>
+
 <p>
 <em><span style="color:rgb(255,153,0)">a Constrained and Unconstrained Testing Environment on steroids</span></em></p>
 
