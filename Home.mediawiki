@@ -1,10 +1,4 @@
-<p>
-&nbsp;<span style="color:rgb(255,153,0)"><span style="font-family:verdana"><span style="font-size:xx-large"><em><strong>CUTEst</strong></em></span></span></span></p>
-
-<span style="color:#FF0000"> CUTest </span>
-
-<p>
-<em><span style="color:rgb(255,153,0)">a Constrained and Unconstrained Testing Environment on steroids</span></em></p>
+<h2>CUTEst, a Constrained and Unconstrained Testing Environment on steroids</h2>
 
 <p align="justify">
 <strong>CUTEst</strong> is the latest evolution of CUTE, the constrained and unconstrained testing environment for numerical optimization.</p>
