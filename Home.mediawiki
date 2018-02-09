@@ -7,10 +7,10 @@
 Linux and OSX users wishing to install with gcc/gfortran may install CUTEst using the <a href="https://github.com/dpo/homebrew-cutest">Homebrew</a> package manager.</p>
 
 <p align="justify">
-To use CUTEst, you will need to install three packages, archdefs, SIFDecode and CUTEst. To keep things simple, install all three packages in the same directory:</p>
+To use CUTEst, you will need to install three packages, ARCHDefs, SIFDecode and CUTEst. To keep things simple, install all three packages in the same directory:</p>
 
 <ul>
-	<li>To download archdefs using svn,</li>
+	<li>To download ARCHDefs using svn,</li>
 </ul>
 
 <p>
