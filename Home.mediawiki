@@ -83,7 +83,7 @@ Remember to set the environment variables as indicated by the installation scrip
 To obtain the test problem set,&nbsp; either download it using</p>
 
 <p>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; svn checkout --username anonymous <a href="http://ccpforge.cse.rl.ac.uk/svn/cutest/sif/trunk">http://ccpforge.cse.rl.ac.uk/svn/cutest/sif/trunk</a> ./sif</p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; git clone <a href="https://bitbucket.org/optrove/sif">https://bitbucket.org/optrove/sif</a> ./sif </p>
 
 <p>
 or download/unpack one of the available stable zip or tar bundles from&nbsp;</p>
@@ -101,7 +101,7 @@ or see</p>
 A further set of quadratic programming test problems by Maros and Meszaros may be downloaded using</p>
 
 <p>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; svn checkout --username anonymous <a href="http://ccpforge.cse.rl.ac.uk/svn/cutest/sif/trunk">http://ccpforge.cse.rl.ac.uk/svn/cutest/marosmeszaros/trunk</a> ./marosmeszaros&nbsp;</p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; git clone <a href="https://bitbucket.org/optrove/maros-meszaros">https://bitbucket.org/optrove/maros-meszaros</a> ./marosmeszaros </p>
 
 <p align="justify">
 or download/unpack one of the available stable zip or tar bundles from&nbsp;</p>
