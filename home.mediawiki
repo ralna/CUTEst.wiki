@@ -120,3 +120,9 @@ A short description of the design and scope of CUTEst is&nbsp;available as</p>
 
 <p>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="http://purl.org/net/epubs/work/65540">http://purl.org/net/epubs/work/65540</a>.</p>
+
+<p align="justify">
+If you wish to use CUTEst with python, Jari Fowkes and Lindon Roberts from Oxford University have kindly provided an interface:<p>
+
+<p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://github.com/jfowkes/pycutest">https://github.com/jfowkes/pycutest</a>.</p>
