@@ -128,7 +128,13 @@ If you wish to use CUTEst with python, Jari Fowkes and Lindon Roberts from Oxfor
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://github.com/jfowkes/pycutest">https://github.com/jfowkes/pycutest</a>.</p>
 
 <p align="justify">
-In order to install a particular brand of CUTEst, execute<p>
+In order to uninstall a particular brand of CUTEst, execute<p>
 
 <p>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  $CUTEST/bin/uninstall_cutest </p>
+
+<p align="justify">
+To completely remove CUTEStIn order to uninstall a particular brand of CUTEst, execute<p>
+
+<p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; rm -rf $CUTEST ~/.cutest </p>
