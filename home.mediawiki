@@ -71,7 +71,7 @@ To use CUTEst, you will need to install three packages, ARCHDefs, SIFDecode and 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; and download/unpack one of the available stable zip or tar bundles.</p>
 
 <p align="justify">
-Next, set the environment variables $ARCHDEFS, $SIFDECODE and $CUTEST, respectively, to point to the instalation directories used above. If you intend to use the Matlab interfaces, also set the environment variable $MYMATLAB to&nbsp;<em> </em>point to the directory containing your installed Matlab; Matlab&#39;s mex executable should be found under $MYMATLAB/bin.</p>
+Next, set the environment variables $ARCHDEFS, $SIFDECODE and $CUTEST, respectively, to point to the instalation directories used above. If you intend to use the Matlab interfaces, also set the environment variable $MYMATLAB to&nbsp;<em> </em>point to the directory containing your installed Matlab; Matlab&#39;s mex executable should be found under $MYMATLAB/bin. You may also wish to consult the README in $CUTEST.</p>
 
 <p align="justify">
 Now move to the ./cutest directory, enter the command $ARCHDEFS/install_optrove and follow the instructions.</p>
@@ -126,3 +126,9 @@ If you wish to use CUTEst with python, Jari Fowkes and Lindon Roberts from Oxfor
 
 <p>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://github.com/jfowkes/pycutest">https://github.com/jfowkes/pycutest</a>.</p>
+
+<p align="justify">
+In order to install a particular brand of CUTEst, execute<p>
+
+<p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  $CUTEST/bin/uninstall_cutest </p>
