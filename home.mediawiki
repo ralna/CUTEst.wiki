@@ -134,7 +134,7 @@ In order to uninstall a particular brand of CUTEst, execute<p>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  $CUTEST/bin/uninstall_cutest </p>
 
 <p align="justify">
-To completely remove CUTEStIn order to uninstall a particular brand of CUTEst, execute<p>
+To completely remove CUTEst, execute<p>
 
 <p>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; rm -rf $CUTEST ~/.cutest </p>
