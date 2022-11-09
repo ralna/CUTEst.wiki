@@ -95,7 +95,7 @@ or download/unpack one of the available stable zip or tar bundles from&nbsp;</p>
 or see</p>
 
 <p>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;<a href="ftp://ftp.numerical.rl.ac.uk/pub/cutest/sif/mastsif.html">ftp://ftp.numerical.rl.ac.uk/pub/cutest/sif/mastsif.html</a></p>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;<a href="https://www.cuter.rl.ac.uk/mastsif.html">https://www.cuter.rl.ac.uk/mastsif.html</a></p>
 
 <p align="justify">
 A further set of quadratic programming test problems by Maros and Meszaros may be downloaded using</p>
@@ -113,7 +113,7 @@ or download/unpack one of the available stable zip or tar bundles from&nbsp;</p>
 or see</p>
 
 <p>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<a href="ftp://ftp.numerical.rl.ac.uk/pub/cutest//marosmeszaros/marmes.html">ftp://ftp.numerical.rl.ac.uk/pub/cutest//marosmeszaros/marmes.html</a></p>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<a href="https://www.cuter.rl.ac.uk/marosmeszaros/marmes.html">https://www.cuter.rl.ac.uk/marosmeszaros/marmes.html</a></p>
 
 <p align="justify">
 A short description of the design and scope of CUTEst is&nbsp;available as</p>
